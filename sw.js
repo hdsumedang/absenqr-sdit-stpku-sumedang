@@ -1,4 +1,4 @@
-const CACHE_NAME = 'absensi-albaridji-v1';
+const CACHE_NAME = 'absensi-sdit-ku-v1';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
