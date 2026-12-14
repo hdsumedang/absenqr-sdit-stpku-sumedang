@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "MTS AL BARIDJI - Absensi QR & Telegram",
-  "short_name": "Absensi Al Baridji",
-  "description": "Sistem Informasi Absensi Siswa Berbasis QR Code dan Notifikasi Telegram MTs Al Baridji",
+  "name": "SDIT STP KHOIRU UMMAH SUMEDANG - Absensi QR & Telegram",
+  "short_name": "Absensi SDIT KU",
+  "description": "Sistem Informasi Absensi Siswa Berbasis QR Code dan Notifikasi Telegram SDIT STP Khoiru Ummah Sumedang",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -32,7 +32,7 @@
       "sizes": "540x960",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Tampilan Scanner QR Absensi MTs Al Baridji"
+      "label": "Tampilan Scanner QR Absensi SDIT STP Khoiru Ummah Sumedang"
     }
   ]
 }
